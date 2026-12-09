@@ -147,9 +147,9 @@ static struct key bindings[] = {
 	{ 'k',            SEL_PREV },
 	{ KEY_UP,         SEL_PREV },
 	/* Page down */
-	{ KEY_NPAGE,      SEL_PGDN },
+	{ 'J',      SEL_PGDN },
 	/* Page up */
-	{ KEY_PPAGE,      SEL_PGUP },
+	{ 'K',      SEL_PGUP },
 	/* Ctrl+D */
 	{ CONTROL('D'),   SEL_CTRL_D },
 	/* Ctrl+U */
@@ -204,7 +204,7 @@ static struct key bindings[] = {
 	/* Toggle hide .dot files */
 	{ '.',            SEL_HIDDEN },
 	/* Detailed listing */
-	{ 'd',            SEL_DETAIL },
+	{ 'i',            SEL_DETAIL },
 	/* File details */
 	{ 'f',            SEL_STATS },
 	{ CONTROL('F'),   SEL_STATS },
@@ -238,7 +238,7 @@ static struct key bindings[] = {
 	{ 'w',            SEL_CPMVAS },
 	{ CONTROL('W'),   SEL_CPMVAS },
 	/* Delete from selection buffer */
-	{ 'x',            SEL_TRASH },
+	{ 'd',            SEL_TRASH },
 	{ CONTROL('X'),   SEL_TRASH },
 	{ 'X',            SEL_RM_RF },
 	/* Open in a custom application */
@@ -282,7 +282,7 @@ static struct key bindings[] = {
 	/* Quit a context */
 	{ 'q',            SEL_QUITCTX },
 	/* Change dir on quit */
-	{ CONTROL('G'),   SEL_QUITCD },
+	{ 'x',   SEL_QUITCD },
 	/* Quit */
 	{ CONTROL('Q'),   SEL_QUIT },
 	/* Quit with an error code */
